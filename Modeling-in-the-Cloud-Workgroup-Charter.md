@@ -60,7 +60,7 @@ The Air Quality Modeling in the Cloud Workgroup will meet monthly by either conf
 
 The workgroup will operate under the following guidelines:
 
-* Members will treat each other with respect. Workgroup discussions will be most effective when there is psychological safety (see Google re:Work) and candor among the members.  
+* Members will treat each other with respect. Workgroup discussions will be most effective when there is psychological safety (see Google's [Project Aristotle](https://rework.withgoogle.com/guides/understanding-team-effectiveness/steps/introduction/)) and candor among the members.  
 
 * Members will share relevant and important information from their respective programs to support technical discussions.
 
