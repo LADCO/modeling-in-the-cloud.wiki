@@ -1,3 +1,3 @@
 # Modeling in the Cloud Workgroup Wiki
 
-[Modeling in the Cloud Workgroup Charter](Modeling in the Cloud Workgroup Charter)
+[https://github.com/LADCO/modeling-in-the-cloud/wiki/Modeling-in-the-Cloud-Workgroup-Charter](Modeling in the Cloud Workgroup Charter)
